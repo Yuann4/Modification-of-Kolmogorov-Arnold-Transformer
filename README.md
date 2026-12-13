@@ -1,5 +1,7 @@
 # Modification of Kolmogorov-Arnold Transformer
 
+English | [繁體中文](README.zh-TW.md)
+
 2025 · PyTorch · Image classification · Group project
 
 We tried to improve the Kolmogorov-Arnold Transformer (KAT) for image classification in three ways: adding local feature extraction, replacing the base function of GR-KAN, and extending the rational activation with a gated polynomial branch. The full write-up is in the [report](reports/2025CV_Final_Report.pdf).
@@ -50,8 +52,8 @@ RGPB(x) = base(x) + alpha * sigmoid(g) * poly(x)
 Install `torch` and `torchvision` for your CUDA version from the [PyTorch site](https://pytorch.org/get-started/locally/) first. We tested with `torch==2.9.1+cu128`.
 
 ```bash
-git clone https://github.com/Yuann4/Modification-of-Kolmogorov-Arnold-Transformer.git
-cd Modification-of-Kolmogorov-Arnold-Transformer
+git clone https://github.com/Yuann4/modification-of-kolmogorov-arnold-transformer.git
+cd modification-of-kolmogorov-arnold-transformer
 pip install -r requirements.txt
 python smoke_test.py
 ```
